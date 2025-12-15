@@ -6,6 +6,6 @@ Section: A
 Branch: Computer Science Engineering
 Year Of Admission: 2023
 College Name: GITW
-UG Degree: B.Tech-Computer Science
-PG Degree: M.Tech-Cyber Security
-PhD Degree:Cyber Security
+SSLC: K.K English School
+PG Degree: Narayana PU college
+PhD Degree: Ghousia Institution Of Tecnology For Women
