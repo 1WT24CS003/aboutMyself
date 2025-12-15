@@ -7,5 +7,5 @@ Branch: Computer Science Engineering
 Year Of Admission: 2023
 College Name: GITW
 SSLC: K.K English School
-PG Degree: Narayana PU college
-PhD Degree: Ghousia Institution Of Tecnology For Women
+PU College: Narayana PU college
+Degree College: Ghousia Institution Of Tecnology For Women
