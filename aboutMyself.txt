@@ -6,7 +6,7 @@ Section: A
 Branch: Computer Science Engineering
 Year Of Admission: 2024
 College Name: GITW
-School Name:K K English High School
-College Name:Narayana PU/+2 College
+SSLC:K K English High School
+PUC:Narayana PU/+2 College
 UG Degree:2nd year BE CSE 
 
